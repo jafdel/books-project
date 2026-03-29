@@ -1,0 +1,163 @@
+[
+    {
+        "title": "Brave New World",
+        "author": "Aldous Huxley",
+        "genre": "Science Fiction",
+        "year": 1932,
+        "price": 4.99
+    },
+    {
+        "title": "Catch 22",
+        "author": "Joseph Heller",
+        "genre": "Satire",
+        "year": 1961,
+        "price": 5.99
+    },
+    {
+        "title": "Do Androids Dream of Electric Sheep",
+        "author": "Philip K. Dick",
+        "genre": "Science Fiction",
+        "year": 1968,
+        "price": 13.99
+    },
+    {
+        "title": "Fahrenheit 451",
+        "author": "Ray Bradbury",
+        "genre": "Science Fiction",
+        "year": 1953,
+        "price": 12.99
+    },
+    {
+        "title": "Something Happened",
+        "author": "Joseph Heller",
+        "genre": "Literary Novel",
+        "year": 1974,
+        "price": 5.99
+    },
+    {
+        "title": "The Face of Another",
+        "author": "Kobo Abe",
+        "genre": "Psychological Fiction",
+        "year": 1964,
+        "price": 11.99
+    },
+    {
+        "title": "The Man in the High Castle",
+        "author": "Philip K. Dick",
+        "genre": "Science Fiction",
+        "year": 1962,
+        "price": 4.99
+    },
+    {
+        "title": "The Man who Mistook His Wife for a Hat",
+        "author": "Oliver Sacks",
+        "genre": "Psychology",
+        "year": 1985,
+        "price": 6.99
+    },
+    {
+        "title": "Trainspotting",
+        "author": "Irvine Welsh",
+        "genre": "Fiction",
+        "year": 1993,
+        "price": 12.99
+    },
+    {
+        "title": "24 Hour Party People: What the Sleeve Notes Never Tell You",
+        "author": "Tony Wilson",
+        "genre": "Non-Fiction / Music",
+        "year": 2002,
+        "price": 8.99
+    },
+    {
+        "title": "You Like it Darker",
+        "author": "Stephen King",
+        "genre": "Horror",
+        "year": 2024,
+        "price": 13.5
+    },
+    {
+        "title": "The Kite Runner",
+        "author": "Khaled Hosseini",
+        "genre": "Historical Fiction",
+        "year": 2003,
+        "price": 0.0
+    },
+    {
+        "title": "New Testament Bible",
+        "author": "Various Authors",
+        "genre": "",
+        "year": 0,
+        "price": 0.001
+    },
+    {
+        "title": "The Handmaid's Tale",
+        "author": "Margaret Atwood",
+        "genre": "Dystopian Fiction",
+        "year": 1985,
+        "price": 10.0
+    },
+    {
+        "title": "The Catcher in the Rye",
+        "author": "J. D. Salinger",
+        "genre": "Fiction",
+        "year": 1951,
+        "price": 8.99
+    },
+    {
+        "title": "The Remains of the Day",
+        "author": "Kazuo Ishiguro",
+        "genre": "Historical Fiction",
+        "year": 1989,
+        "price": 6.99
+    },
+    {
+        "title": "Anxiety and Panic",
+        "author": "Dr. Harry Barry",
+        "genre": "Psychology",
+        "year": 2017,
+        "price": 7.99
+    },
+    {
+        "title": "Left Out",
+        "author": "Gabriel Pogrund and Patrick Maguire",
+        "genre": "Non-Fiction / Politics",
+        "year": 2020,
+        "price": 12.99
+    },
+    {
+        "title": "Old Testament Bible",
+        "author": "Various Authors",
+        "genre": "",
+        "year": 0,
+        "price": 0.0
+    },
+    {
+        "title": "Fourteen Days",
+        "author": "Margaret Atwood",
+        "genre": "Literary Fiction",
+        "year": 2024,
+        "price": 9.99
+    },
+    {
+        "title": "The Dirt",
+        "author": "Tommy Lee",
+        "genre": "Non-Fiction / Music",
+        "year": 2002,
+        "price": 12.99
+    },
+    {
+        "title": "Change of Heart",
+        "author": "Jodi Picoult",
+        "genre": "Medical Fiction",
+        "year": 2008,
+        "price": 7.99
+    },
+    {
+        "title": "It",
+        "author": "Stephen King",
+        "genre": "Horror",
+        "year": 1986,
+        "price": 10.99
+    }
+]
